@@ -1,0 +1,12 @@
+{
+  "name": "Materada Residence Poreč",
+  "short_name": "Materada",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f5f8ee",
+  "theme_color": "#f5f8ee",
+  "icons": [
+    { "src": "favicon.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,1 @@
+import{t as e}from"./back-closes.xG5ypdj-.js";for(let t of document.querySelectorAll(`[data-plan-open]`)){let n=t.closest(`.fplan`).querySelector(`[data-plan-dlg]`),r=null;t.addEventListener(`click`,()=>{n.showModal(),r=e(()=>n.close())}),n.addEventListener(`close`,()=>{r?.closed(),r=null}),n.addEventListener(`click`,e=>{e.target===n&&n.close()})}
